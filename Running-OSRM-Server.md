@@ -5,16 +5,16 @@
 
 ## Importing OSRM Data
 
-The following is taken from the [OSRM-Backend Github Wiki](https://github.com/Project-OSRM/osrm-backend/wiki/Running-OSRM/_edit)
+The following is taken from the [OSRM-Backend Github Wiki](https://github.com/Project-OSRM/osrm-backend/wiki/Running-OSRM/_edit) with minor localisation adjustments.
 
 Quickstart:
 
 ``` BASH
-wget http://download.geofabrik.de/europe/germany/berlin-latest.osm.pbf
+wget http://download.geofabrik.de/europe/british-isles-latest.osm.pbf
 
-osrm-extract berlin-latest.osm.pbf -p profiles/car.lua
-osrm-contract berlin-latest.osrm
-osrm-routed berlin-latest.osrm
+osrm-extract british-isles-latest.osm.pbf -p profiles/car.lua
+osrm-contract british-isles-latestosrm
+osrm-routed british-isles-latest.osrm
 ```
 
 ## Extracting the Road Network (osrm-extract)
